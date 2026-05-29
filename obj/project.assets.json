@@ -5641,23 +5641,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\LucasDeAraujoAndrade\\.nuget\\packages\\": {},
+    "C:\\Users\\MarcosFelicianoBalma\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\LucasDeAraujoAndrade\\Documents\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados.csproj",
+      "projectUniqueName": "C:\\Users\\MarcosFelicianoBalma\\Documents\\Projetos\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados.csproj",
       "projectName": "App-segundo-app-BancoDeDados",
-      "projectPath": "C:\\Users\\LucasDeAraujoAndrade\\Documents\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados.csproj",
-      "packagesPath": "C:\\Users\\LucasDeAraujoAndrade\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\LucasDeAraujoAndrade\\Documents\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\obj\\",
+      "projectPath": "C:\\Users\\MarcosFelicianoBalma\\Documents\\Projetos\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados.csproj",
+      "packagesPath": "C:\\Users\\MarcosFelicianoBalma\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\MarcosFelicianoBalma\\Documents\\Projetos\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\App-segundo-app-BancoDeDados\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\LucasDeAraujoAndrade\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\MarcosFelicianoBalma\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
